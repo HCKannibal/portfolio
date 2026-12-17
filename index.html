@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Сережа и Тумар — веб-дизайн</title>
+<meta name="claude:search" content="Портфолио дуэта веб-дизайнеров Сережи и Тумара: крупный заголовок с именами, короткий рассказ о дуэте и контакты. Есть светлая и тёмная тема. Похоже на сайт-визитку дизайн-студии.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EDF0F7;--ink:#12152B;--blue:#2438F5;--muted:#4B5170;--card:#FFFFFF;--line:#C9CFE2;--on-blue:#FFFFFF;
+  --display:"Unbounded","Arial Black",system-ui,sans-serif;--body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1226;--ink:#EEF0FA;--blue:#8793FF;--muted:#A3A9C9;--card:#181C38;--line:#2B3058;--on-blue:#0F1226}}
+:root[data-theme="dark"]{--bg:#0F1226;--ink:#EEF0FA;--blue:#8793FF;--muted:#A3A9C9;--card:#181C38;--line:#2B3058;--on-blue:#0F1226}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+header{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0}
+.logo{font:800 1.1rem var(--display);text-decoration:none}
+nav{display:flex;gap:1.5rem}
+nav a{text-decoration:none;font-weight:500}
+nav a:hover{color:var(--blue)}
+.hero{padding:clamp(2.5rem,8vw,6rem) 0 clamp(3rem,7vw,5rem)}
+h1{margin:0;font:800 clamp(2.9rem,12.5vw,10.5rem)/1 var(--display);letter-spacing:-.04em}
+h1 span{display:block}
+.n1{animation:in .9s cubic-bezier(.2,.7,.2,1) both}
+.n2{text-align:right;color:transparent;-webkit-text-stroke:max(2px,.012em) var(--ink);animation:in .9s .15s cubic-bezier(.2,.7,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(.25em)}to{opacity:1;transform:none}}
+.intro{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-top:clamp(2rem,5vw,3.5rem)}
+.intro p{margin:0;max-width:34rem;font-size:1.25rem;color:var(--muted)}
+.btn{display:inline-block;background:var(--blue);color:var(--on-blue);font-weight:700;text-decoration:none;padding:.95rem 1.6rem;border-radius:999px}
+.btn:hover{filter:brightness(1.1)}
+h2{font:800 clamp(1.8rem,4.5vw,3rem)/1.1 var(--display);letter-spacing:-.03em;margin:0 0 1.5rem}
+.works{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.bar{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.bar h2{margin:0}
+.chips{display:flex;gap:.5rem}
+.chip{font:700 .95rem var(--body);padding:.55rem 1.1rem;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:1.5rem}
+.tile{background:var(--card);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.tile[hidden]{display:none}
+.cover{position:relative;aspect-ratio:4/3;background:var(--c1);overflow:hidden;color:#12152B}
+.cover b{position:absolute;left:8%;bottom:9%;font:800 clamp(1.8rem,4vw,2.6rem)/1 var(--display);letter-spacing:-.04em}
+.cover i{position:absolute;background:var(--c2)}
+.cover i+i{background:var(--c3)}
+.v1 i:first-of-type{width:46%;aspect-ratio:1;border-radius:50%;right:-8%;top:-10%}
+.v1 i+i{width:30%;height:16%;border-radius:999px;left:8%;top:12%}
+.v2 i:first-of-type{width:62%;height:42%;border-radius:14px;right:8%;top:10%}
+.v2 i+i{width:22%;aspect-ratio:1;border-radius:50%;left:8%;top:14%}
+.v3 i:first-of-type{width:100%;height:34%;left:0;top:0}
+.v3 i+i{width:26%;aspect-ratio:1;border-radius:14px;right:10%;top:22%;transform:rotate(12deg)}
+.info{padding:1.1rem 1.4rem 1.4rem}
+.info h3{margin:0 0 .25rem;font:700 1.15rem var(--body)}
+.info p{margin:0 0 .9rem;color:var(--muted);font-size:1rem}
+.by{display:flex;gap:.4rem;font:700 .8rem var(--display)}
+.by span{padding:.2rem .65rem;border-radius:999px;border:2px solid var(--ink)}
+.by .s{background:var(--ink);color:var(--bg)}
+.about{padding:clamp(2.5rem,6vw,4.5rem) 0;border-top:2px solid var(--line)}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2rem 3rem}
+.duo h3{margin:0 0 .5rem;font:800 clamp(2rem,5vw,3.2rem)/1 var(--display);letter-spacing:-.04em}
+.duo .o{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.duo p{margin:0;max-width:30rem;color:var(--muted)}
+.contact{padding:clamp(2.5rem,6vw,4.5rem) 0 4rem;border-top:2px solid var(--line)}
+.contact h2{font-size:clamp(2.2rem,7vw,5rem)}
+.links{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+.links a:not(.btn){font-weight:700}
+footer{padding:1.5rem 0 2rem;color:var(--muted);font-size:.95rem}
+@media (prefers-reduced-motion:reduce){.n1,.n2{animation:none}html{scroll-behavior:auto}}
+@media (max-width:560px){nav{gap:1rem}.n2{text-align:left}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="#top">С&amp;Т</a>
+    <nav>
+      <a href="#about">О нас</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1><span class="n1">Сережа</span><span class="n2">и Тумар</span></h1>
+      <div class="intro">
+        <p>Два веб-дизайнера. Делаем сайты, в которых понятно, куда нажать, и приятно остаться.</p>
+        <a class="btn" href="#contact">Написать нам</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>О нас</h2>
+      <div class="duo">
+        <div>
+          <h3>Сережа</h3>
+          <p>Веб-дизайнер. Отвечает за структуру страниц, сетку и то, чтобы сайт было легко читать. Здесь будет пара строк о вас.</p>
+        </div>
+        <div>
+          <h3 class="o">Тумар</h3>
+          <p>Веб-дизайнер. Отвечает за цвет, шрифты и настроение проекта. Здесь будет пара строк о вас.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Давайте сделаем ваш сайт</h2>
+      <div class="links">
+        <a class="btn" href="mailto:hello@example.com">Написать нам</a>
+        <a href="https://t.me/example">Telegram</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Сережа и Тумар</footer>
+</div>
+</body>
+</html>
